@@ -1,0 +1,194 @@
+[
+  {
+    "id": "faq-001",
+    "category": "Account",
+    "question": "How do I reset my password?",
+    "answer": "Choose Forgot password on the sign-in page and follow the reset link sent to your registered email."
+  },
+  {
+    "id": "faq-002",
+    "category": "Account",
+    "question": "How do I create an account?",
+    "answer": "Choose Sign Up, enter the required details, create a strong password, and verify your email."
+  },
+  {
+    "id": "faq-003",
+    "category": "Account",
+    "question": "I cannot log in. What should I do?",
+    "answer": "Check your email and password, check your internet connection, and use Forgot password if needed."
+  },
+  {
+    "id": "faq-004",
+    "category": "Account",
+    "question": "How do I change my email address?",
+    "answer": "Open Account Settings, update your email address, and complete the verification step."
+  },
+  {
+    "id": "faq-005",
+    "category": "Account",
+    "question": "How can I delete my account?",
+    "answer": "Contact customer support to request account deletion and complete identity verification."
+  },
+  {
+    "id": "faq-006",
+    "category": "Orders",
+    "question": "How do I track my order?",
+    "answer": "Open Orders in your account and select an order to view its tracking status."
+  },
+  {
+    "id": "faq-007",
+    "category": "Orders",
+    "question": "Can I cancel an order?",
+    "answer": "Cancellation depends on order status. Check the order details for a Cancel option or contact support."
+  },
+  {
+    "id": "faq-008",
+    "category": "Orders",
+    "question": "My order is delayed. What should I do?",
+    "answer": "Check the tracking page. If there is no update, contact support with your order reference."
+  },
+  {
+    "id": "faq-009",
+    "category": "Orders",
+    "question": "Can I change my delivery address?",
+    "answer": "Contact support as soon as possible. Address changes may not be possible after dispatch."
+  },
+  {
+    "id": "faq-010",
+    "category": "Orders",
+    "question": "Where can I find my order number?",
+    "answer": "Find it in your order confirmation email or in the Orders section of your account."
+  },
+  {
+    "id": "faq-011",
+    "category": "Payments",
+    "question": "Which payment methods are accepted?",
+    "answer": "Available payment methods are displayed at checkout."
+  },
+  {
+    "id": "faq-012",
+    "category": "Payments",
+    "question": "My payment failed. What should I do?",
+    "answer": "Check your payment details and try again. If money was debited, contact support with the transaction reference."
+  },
+  {
+    "id": "faq-013",
+    "category": "Payments",
+    "question": "When will I receive my refund?",
+    "answer": "Refund times depend on your payment provider and bank. Check your account or contact support."
+  },
+  {
+    "id": "faq-014",
+    "category": "Payments",
+    "question": "I was charged twice. What should I do?",
+    "answer": "Keep both transaction references and contact support to investigate the duplicate charge."
+  },
+  {
+    "id": "faq-015",
+    "category": "Payments",
+    "question": "Is online payment secure?",
+    "answer": "Use the official checkout and never share your password, PIN, or one-time password."
+  },
+  {
+    "id": "faq-016",
+    "category": "Technical",
+    "question": "The website is not loading. What can I do?",
+    "answer": "Check your internet, refresh the page, clear browser cache, or try another browser."
+  },
+  {
+    "id": "faq-017",
+    "category": "Technical",
+    "question": "I see an error message. What should I do?",
+    "answer": "Record the exact error and the steps that caused it, then share those details with technical support."
+  },
+  {
+    "id": "faq-018",
+    "category": "Technical",
+    "question": "Which browsers are supported?",
+    "answer": "Use a recent version of Chrome, Firefox, Edge, or Safari."
+  },
+  {
+    "id": "faq-019",
+    "category": "Technical",
+    "question": "Why is the page slow?",
+    "answer": "Check your internet speed, close unused tabs, and reload the page."
+  },
+  {
+    "id": "faq-020",
+    "category": "Technical",
+    "question": "How do I report a bug?",
+    "answer": "Send support the steps to reproduce the issue and the expected and actual behavior."
+  },
+  {
+    "id": "faq-021",
+    "category": "Returns",
+    "question": "How do I return an item?",
+    "answer": "Review the return instructions in your order details and contact support about eligibility."
+  },
+  {
+    "id": "faq-022",
+    "category": "Returns",
+    "question": "Can I exchange an item?",
+    "answer": "Exchange availability depends on the item and policy. Contact support with your order reference."
+  },
+  {
+    "id": "faq-023",
+    "category": "Returns",
+    "question": "My returned item has not been updated. What should I do?",
+    "answer": "Keep your return tracking receipt and contact support if the status does not update."
+  },
+  {
+    "id": "faq-024",
+    "category": "Returns",
+    "question": "Who pays return shipping?",
+    "answer": "Return shipping responsibility depends on the reason and applicable policy. Confirm with support."
+  },
+  {
+    "id": "faq-025",
+    "category": "Support",
+    "question": "How can I contact customer support?",
+    "answer": "Use the Contact Support option on the website and provide a description of your issue."
+  },
+  {
+    "id": "faq-026",
+    "category": "Support",
+    "question": "Can I speak to a human agent?",
+    "answer": "Ask for a human agent in this chat. SmartAssist will create an escalation record in this demo."
+  },
+  {
+    "id": "faq-027",
+    "category": "Support",
+    "question": "What are your support hours?",
+    "answer": "Support hours are not configured in this demo. Contact the support team to confirm availability."
+  },
+  {
+    "id": "faq-028",
+    "category": "Privacy",
+    "question": "How is my personal information handled?",
+    "answer": "Use official support channels and do not share passwords, PINs, or one-time passwords in chat."
+  },
+  {
+    "id": "faq-029",
+    "category": "Privacy",
+    "question": "How can I keep my account secure?",
+    "answer": "Use a unique strong password, enable multi-factor authentication, and never share verification codes."
+  },
+  {
+    "id": "faq-030",
+    "category": "General",
+    "question": "How does SmartAssist work?",
+    "answer": "SmartAssist uses NLP to understand questions, RAG to retrieve relevant knowledge, and an LLM to compose responses."
+  },
+  {
+    "id": "faq-031",
+    "category": "General",
+    "question": "Can SmartAssist remember previous messages?",
+    "answer": "Yes. This demo stores conversation messages by session in SQLite and can provide recent context to the LLM."
+  },
+  {
+    "id": "faq-032",
+    "category": "General",
+    "question": "What happens if SmartAssist cannot answer?",
+    "answer": "If the knowledge match is weak, SmartAssist recommends human support and creates an escalation record."
+  }
+]
